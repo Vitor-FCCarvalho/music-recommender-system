@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+*.env
+
+# Data files
+data/
+*.parquet
+*.csv
+*.zip
+
+# Databricks
+.databricks/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
